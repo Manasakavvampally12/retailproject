@@ -1,0 +1,132 @@
+[
+  {
+    "order_id": 9001,
+    "order_date": "2024-01-10",
+    "customer": {
+      "customer_id": 1001,
+      "customer_name": "Ravi Kumar",
+      "city": "Hyderabad",
+      "loyalty_level": "Gold"
+    },
+    "store": {
+      "store_id": 1,
+      "store_name": "Hyderabad Central",
+      "region": "South"
+    },
+    "payment_method": "UPI",
+    "order_items": [
+      {
+        "product_id": 501,
+        "product_name": "Laptop",
+        "category": "Electronics",
+        "quantity": 1,
+        "price": 55000
+      }
+    ],
+    "total_amount": 55000
+  },
+  {
+    "order_id": 9002,
+    "order_date": "2024-01-12",
+    "customer": {
+      "customer_id": 1002,
+      "customer_name": "Sneha Reddy",
+      "city": "Bangalore",
+      "loyalty_level": "Silver"
+    },
+    "store": {
+      "store_id": 2,
+      "store_name": "Mumbai Mall",
+      "region": "West"
+    },
+    "payment_method": "Credit Card",
+    "order_items": [
+      {
+        "product_id": 504,
+        "product_name": "T-Shirt",
+        "category": "Fashion",
+        "quantity": 2,
+        "price": 1200
+      }
+    ],
+    "total_amount": 2400
+  },
+  {
+    "order_id": 9003,
+    "order_date": "2024-01-15",
+    "customer": {
+      "customer_id": 1003,
+      "customer_name": "Amit Sharma",
+      "city": "Mumbai",
+      "loyalty_level": "Bronze"
+    },
+    "store": {
+      "store_id": 3,
+      "store_name": "Bangalore Plaza",
+      "region": "South"
+    },
+    "payment_method": "Debit Card",
+    "order_items": [
+      {
+        "product_id": 503,
+        "product_name": "Running Shoes",
+        "category": "Fashion",
+        "quantity": 1,
+        "price": 3500
+      }
+    ],
+    "total_amount": 3500
+  },
+  {
+    "order_id": 9004,
+    "order_date": "2024-01-18",
+    "customer": {
+      "customer_id": 1004,
+      "customer_name": "Neha Gupta",
+      "city": "Delhi",
+      "loyalty_level": "Gold"
+    },
+    "store": {
+      "store_id": 4,
+      "store_name": "Delhi Hub",
+      "region": "North"
+    },
+    "payment_method": "Cash",
+    "order_items": [
+      {
+        "product_id": 505,
+        "product_name": "Office Chair",
+        "category": "Furniture",
+        "quantity": 1,
+        "price": 7000
+      }
+    ],
+    "total_amount": 7000
+  },
+  {
+    "order_id": 9005,
+    "order_date": "2024-01-20",
+    "customer": {
+      "customer_id": 1005,
+      "customer_name": "Rahul Verma",
+      "city": "Chennai",
+      "loyalty_level": "Silver"
+    },
+    "store": {
+      "store_id": 5,
+      "store_name": "Chennai Center",
+      "region": "South"
+    },
+    "payment_method": "UPI",
+    "order_items": [
+      {
+        "product_id": 502,
+        "product_name": "Smartphone",
+        "category": "Electronics",
+        "quantity": 1,
+        "price": 30000
+      }
+    ],
+    "total_amount": 30000
+  }
+]
